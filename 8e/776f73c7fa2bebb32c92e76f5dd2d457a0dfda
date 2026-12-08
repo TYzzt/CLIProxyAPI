@@ -1,0 +1,22 @@
+internal/runtime/executor/helps/copilot_translation.go
+  s_629e41cb1aaab3::t_246736831dd19b 51-55
+  s_629e41cb1aaab3::t_49de127e10cb87 10
+internal/runtime/executor/copilot_executor_multi_agent_test.go
+  s_629e41cb1aaab3::t_42754ec4871c5b 1-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8e776f73c7fa2bebb32c92e76f5dd2d457a0dfda",
+  "prompts": {},
+  "sessions": {
+    "s_629e41cb1aaab3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2537b-e769-7373-adb5-476eb9177c99",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhaotao1 <zhaotao1@lenovo.com>"
+    }
+  }
+}
