@@ -1,0 +1,26 @@
+internal/runtime/executor/copilot_executor_multi_agent_test.go
+  s_629e41cb1aaab3::t_c63bc946a1e4b1 21,75-83
+  s_629e41cb1aaab3::t_754c1a1413bbe4 6,10,19,22,24-31,40-50,53-54,59,67,70-74,84-86
+internal/client/codex/optimize-multi-agent-v2/optimize_multi_agent_v2.go
+  s_629e41cb1aaab3::t_c63bc946a1e4b1 96-104
+internal/runtime/executor/copilot_executor.go
+  s_629e41cb1aaab3::t_c63bc946a1e4b1 469-470
+internal/runtime/executor/helps/codex_multi_agent_v2.go
+  s_629e41cb1aaab3::t_c63bc946a1e4b1 39-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8c3ccffb2c89df2f4a138873842eee40caed1e19",
+  "prompts": {},
+  "sessions": {
+    "s_629e41cb1aaab3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2537b-e769-7373-adb5-476eb9177c99",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhaotao1 <zhaotao1@lenovo.com>"
+    }
+  }
+}
